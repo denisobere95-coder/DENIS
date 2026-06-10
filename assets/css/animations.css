@@ -1,0 +1,729 @@
+/* ============================================
+   ARSHA - PREMIUM ANIMATIONS & EFFECTS
+   Kenya Business Solutions - ENHANCED VERSION
+   ============================================ */
+
+/* ========== KEYFRAME ANIMATIONS ========== */
+
+/* Fade In Effect */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Slide Up Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide Left Animation */
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Slide Right Animation */
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Scale In Animation */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Bounce In Animation */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Glow Effect */
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(13, 110, 253, 0.8);
+  }
+}
+
+/* Enhanced Glow Effect */
+@keyframes glowIntense {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.6),
+                0 0 20px rgba(13, 110, 253, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(13, 110, 253, 0.9),
+                0 0 35px rgba(13, 110, 253, 0.5);
+  }
+}
+
+/* Pulse Effect */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Typewriter Effect */
+@keyframes typewriter {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Blinking Cursor */
+@keyframes blink {
+  0%, 49% {
+    border-right-color: rgba(255, 255, 255, 0.75);
+  }
+  50%, 100% {
+    border-right-color: transparent;
+  }
+}
+
+/* Shimmer Effect */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Float Animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Float Smooth */
+@keyframes floatSmooth {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.02);
+  }
+}
+
+/* Rotate Animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Spin Animation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Gradient Animation */
+@keyframes gradientShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Underline Expand */
+@keyframes underlineExpand {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Wave Animation */
+@keyframes wave {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  25% {
+    transform: translateY(-10px);
+  }
+  50% {
+    transform: translateY(0);
+  }
+  75% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Slide In From Bottom */
+@keyframes slideInBottom {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Rotate In */
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-10deg) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
+/* Flip X */
+@keyframes flipX {
+  from {
+    transform: perspective(400px) rotateY(0);
+  }
+  to {
+    transform: perspective(400px) rotateY(360deg);
+  }
+}
+
+/* ========== SMOOTH GLOBAL TRANSITIONS ========== */
+
+* {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========== HERO SECTION ANIMATIONS ========== */
+
+.hero h1 {
+  animation: slideUp 1s ease-out;
+  font-weight: 700;
+  letter-spacing: -1px;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero p {
+  animation: slideUp 1.2s ease-out;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.hero .d-flex {
+  animation: slideUp 1.4s ease-out;
+}
+
+.hero-img {
+  animation: floatSmooth 4s ease-in-out infinite;
+}
+
+/* ========== BUTTON EFFECTS - PREMIUM ========== */
+
+.btn-get-started,
+.btn-getstarted,
+.btn,
+button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.645, 0.045, 0.355, 1);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.btn-get-started::before,
+.btn-getstarted::before,
+.btn::before,
+button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.6s ease;
+}
+
+.btn-get-started:hover,
+.btn-getstarted:hover,
+.btn:hover,
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(13, 110, 253, 0.35);
+  letter-spacing: 1px;
+}
+
+.btn-get-started:hover::before,
+.btn-getstarted:hover::before,
+.btn:hover::before,
+button:hover::before {
+  left: 100%;
+}
+
+.btn-get-started:active,
+.btn-getstarted:active,
+.btn:active,
+button:active {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(13, 110, 253, 0.25);
+}
+
+/* ========== CARD ANIMATIONS - PREMIUM ========== */
+
+.service-item,
+.team-member,
+.portfolio-item,
+.testimonial-item,
+.pricing-item {
+  animation: fadeIn 0.7s ease-out;
+  transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+  border: 1px solid rgba(13, 110, 253, 0.1);
+  border-radius: 12px;
+}
+
+.service-item:hover,
+.team-member:hover,
+.portfolio-item:hover,
+.pricing-item:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  border-color: rgba(13, 110, 253, 0.3);
+}
+
+.service-item::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  right: -1px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #0d6efd, transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.service-item:hover::before {
+  opacity: 1;
+}
+
+/* ========== LINK ANIMATIONS ========== */
+
+a {
+  position: relative;
+  color: inherit;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:not(.btn, .btn-get-started, .btn-getstarted)::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: linear-gradient(90deg, #0d6efd, #0d6efd);
+  transition: width 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+a:not(.btn, .btn-get-started, .btn-getstarted):hover::after {
+  width: 100%;
+}
+
+/* ========== ICON ANIMATIONS ========== */
+
+.icon,
+i {
+  transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.service-item:hover i,
+.team-member:hover i {
+  transform: scale(1.2) rotateZ(10deg);
+  color: #0d6efd;
+  filter: drop-shadow(0 0 8px rgba(13, 110, 253, 0.5));
+}
+
+/* ========== HEADING ANIMATIONS ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  animation: slideLeft 0.7s ease-out;
+  transition: all 0.3s ease;
+}
+
+h1:hover, h2:hover, h3:hover {
+  color: #0d6efd;
+  text-shadow: 0 0 15px rgba(13, 110, 253, 0.4);
+  transform: translateX(2px);
+}
+
+/* ========== IMAGE ANIMATIONS ========== */
+
+img {
+  animation: fadeIn 0.8s ease-out;
+  transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+img:hover {
+  transform: scale(1.08) rotateZ(1deg);
+  filter: brightness(1.15) drop-shadow(0 0 15px rgba(13, 110, 253, 0.3));
+}
+
+/* ========== NAVIGATION ANIMATIONS ========== */
+
+.navmenu a {
+  position: relative;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.navmenu a::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: -8px;
+  left: 50%;
+  background: linear-gradient(90deg, #0d6efd, #0d6efd);
+  transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.navmenu a:hover::before {
+  width: 60%;
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.5);
+}
+
+.navmenu a.active {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.navmenu a.active::before {
+  width: 100%;
+}
+
+/* ========== FORM ANIMATIONS ========== */
+
+input,
+textarea,
+select {
+  animation: slideUp 0.6s ease-out;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  border: 2px solid rgba(13, 110, 253, 0.1);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(13, 110, 253, 0.3),
+              inset 0 0 10px rgba(13, 110, 253, 0.05);
+  border-color: #0d6efd !important;
+  outline: none;
+}
+
+/* ========== BADGE ANIMATIONS ========== */
+
+.badge {
+  animation: scaleIn 0.4s ease-out;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.badge:hover {
+  transform: scale(1.12) rotate(2deg);
+  box-shadow: 0 0 20px rgba(13, 110, 253, 0.5);
+}
+
+/* ========== PREMIUM EFFECT CLASSES ========== */
+
+/* Shine Effect */
+.shine-effect {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-effect::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  animation: shimmer 4s infinite;
+}
+
+/* Bounce Effect */
+.bounce-effect {
+  animation: bounceIn 0.7s ease-out;
+}
+
+/* Zoom Effect */
+.zoom-effect {
+  transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.zoom-effect:hover {
+  transform: scale(1.12) rotate(1deg);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Float Animate */
+.float-animate {
+  animation: floatSmooth 4s ease-in-out infinite;
+}
+
+/* Blur Transition */
+.blur-transition {
+  transition: filter 0.5s ease;
+}
+
+.blur-transition:hover {
+  filter: blur(0px);
+}
+
+/* ========== SECTION ANIMATIONS ========== */
+
+section {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #0a0a0a;
+  margin-bottom: 10px;
+  animation: slideUp 0.7s ease-out;
+}
+
+.section-title p {
+  font-size: 16px;
+  color: #666;
+  margin-top: 10px;
+  animation: slideUp 0.9s ease-out;
+}
+
+/* ========== RESPONSIVE ANIMATIONS ========== */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .btn-get-started:hover,
+  .btn-getstarted:hover {
+    transform: translateY(-2px);
+  }
+
+  .service-item:hover,
+  .team-member:hover,
+  .portfolio-item:hover,
+  .pricing-item:hover {
+    transform: translateY(-6px);
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  .hero-img {
+    animation: float 3s ease-in-out infinite;
+  }
+}
+
+/* ========== STAGGER ANIMATIONS ========== */
+
+.service-item:nth-child(1) { animation-delay: 0.1s; }
+.service-item:nth-child(2) { animation-delay: 0.2s; }
+.service-item:nth-child(3) { animation-delay: 0.3s; }
+.service-item:nth-child(4) { animation-delay: 0.4s; }
+
+.team-member:nth-child(1) { animation-delay: 0.1s; }
+.team-member:nth-child(2) { animation-delay: 0.2s; }
+.team-member:nth-child(3) { animation-delay: 0.3s; }
+.team-member:nth-child(4) { animation-delay: 0.4s; }
+
+.pricing-item:nth-child(1) { animation-delay: 0.1s; }
+.pricing-item:nth-child(2) { animation-delay: 0.2s; }
+.pricing-item:nth-child(3) { animation-delay: 0.3s; }
+
+/* ========== GRADIENT BACKGROUNDS ========== */
+
+.gradient-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+/* ========== LOADING & PROGRESS ========== */
+
+.spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(13, 110, 253, 0.3);
+  border-radius: 50%;
+  border-top-color: #0d6efd;
+  animation: spin 1s linear infinite;
+}
+
+/* ========== PARALLAX EFFECT ========== */
+
+.parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ========== FAQ ACCORDION ANIMATIONS ========== */
+
+.faq-item {
+  animation: slideUp 0.6s ease-out;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  background: rgba(13, 110, 253, 0.05);
+  border-left: 4px solid #0d6efd;
+  padding-left: 12px;
+}
+
+.faq-toggle {
+  transition: transform 0.4s ease;
+}
+
+.faq-active .faq-toggle {
+  transform: rotate(90deg);
+}
+
+/* ========== CALL-TO-ACTION EFFECTS ========== */
+
+.cta-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-button:hover {
+  animation: pulse 0.6s ease-in-out;
+}
+
+/* ========== FOOTER ANIMATIONS ========== */
+
+footer a {
+  transition: all 0.3s ease;
+}
+
+footer a:hover {
+  color: #0d6efd;
+  transform: translateY(-2px);
+}
+
+/* ========== SMOOTH SCROLL ANCHOR LINKS ========== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========== UTILITY ANIMATION CLASSES ========== */
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.6s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.6s ease-out;
+}
+
+.animate-bounce {
+  animation: bounceIn 0.6s ease-out;
+}
+
